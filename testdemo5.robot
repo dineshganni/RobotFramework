@@ -11,6 +11,7 @@ Test Template    Validate UnSuccesful Login
 
 *** Variables ***
 ${Error Message}    css:.alert-danger
+
 *** Test Cases ***
 Login with user ${username} and password ${InputPassword}    testing    test@123
     [Tags]    SMOKE
